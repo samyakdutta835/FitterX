@@ -32,8 +32,8 @@
           <button class="filter-pill" data-value="chest" aria-pressed="false">Chest</button><button class="filter-pill" data-value="back" aria-pressed="false">Back</button><button class="filter-pill" data-value="shoulders" aria-pressed="false">Shoulders</button><button class="filter-pill" data-value="arms" aria-pressed="false">Arms</button><button class="filter-pill" data-value="legs" aria-pressed="false">Legs</button><button class="filter-pill" data-value="glutes" aria-pressed="false">Glutes</button><button class="filter-pill" data-value="core" aria-pressed="false">Core</button><button class="filter-pill" data-value="cardio" aria-pressed="false">Cardio</button>
         </div></div>
         <div class="filter-row">
-          <label class="select-label">Training for<select id="audience-filter"><option value="all">Everyone</option><option value="men">Men</option><option value="women">Women</option></select></label>
-          <label class="select-label">Training at<select id="location-filter"><option value="all">Home or gym</option><option value="home">At home</option><option value="gym">At the gym</option></select></label>
+          <div class="choice-group"><span class="filter-heading">Training for</span><div class="segmented-control" id="audience-filter" role="group" aria-label="Training for"><button class="segment is-selected" data-value="all" aria-pressed="true">Everyone</button><button class="segment" data-value="men" aria-pressed="false">Men</button><button class="segment" data-value="women" aria-pressed="false">Women</button></div></div>
+          <div class="choice-group"><span class="filter-heading">Training at</span><div class="segmented-control" id="location-filter" role="group" aria-label="Training location"><button class="segment is-selected" data-value="all" aria-pressed="true">Anywhere</button><button class="segment" data-value="home" aria-pressed="false">Home</button><button class="segment" data-value="gym" aria-pressed="false">Gym</button></div></div>
           <button class="reset-filter" id="reset-filters" type="button">Reset filters ↺</button>
         </div>
       </div>
