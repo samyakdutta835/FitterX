@@ -5,7 +5,9 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FitterX - Work Hard To Get Better Life</title>
+  <meta name="description" content="Find your next workout with FitterX. Explore expert-led home and gym training for every goal.">
+  <meta name="theme-color" content="#11130f">
+  <title>FitterX — Train your way</title>
 
   <!-- 
     - favicon
@@ -72,6 +74,9 @@
             <a href="#class" class="navbar-link" data-nav-link>Classes</a>
           </li>
           <li>
+            <a href="#workouts" class="navbar-link" data-nav-link>Workouts</a>
+          </li>
+          <li>
             <a href="./assets/html/exercises.html" class="navbar-link" data-nav-link>
               Exercises
             </a>
@@ -90,6 +95,7 @@
       </nav>
 
       <a href="assets/html/join.html" class="btn btn-secondary">Join Now</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch theme"><span aria-hidden="true">☼</span></button>
 
       <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
         <span class="line"></span>
@@ -128,7 +134,7 @@
               supportive fitness community designed to help you achieve your goals.
             </p>
 
-            <a href="#" class="btn btn-primary">Get Started</a>
+            <a href="#workouts" class="btn btn-primary">Explore workouts <span aria-hidden="true">↗</span></a>
 
           </div>
 
@@ -274,6 +280,63 @@
 
 
 
+
+      <section class="section workout-library" id="workouts" aria-labelledby="workout-library-title">
+        <div class="container">
+          <div class="library-heading">
+            <div>
+              <p class="section-subtitle">The FitterX library</p>
+              <h2 class="h2 section-title" id="workout-library-title">Train your way.</h2>
+              <p class="section-text">Expert-led sessions, built for your goals and your space.</p>
+            </div>
+            <a class="text-link" href="./assets/html/exercises.html">Browse all exercises <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="workout-filters" aria-label="Filter workouts">
+            <div class="filter-group" role="group" aria-label="Workout audience">
+              <span class="filter-label">I’m training as</span>
+              <button class="filter-chip is-selected" type="button" data-filter-group="audience" data-filter="all" aria-pressed="true">Everyone</button>
+              <button class="filter-chip" type="button" data-filter-group="audience" data-filter="men" aria-pressed="false">Men</button>
+              <button class="filter-chip" type="button" data-filter-group="audience" data-filter="women" aria-pressed="false">Women</button>
+            </div>
+            <div class="filter-group" role="group" aria-label="Workout location">
+              <span class="filter-label">Where I train</span>
+              <button class="filter-chip is-selected" type="button" data-filter-group="location" data-filter="all" aria-pressed="true">Anywhere</button>
+              <button class="filter-chip" type="button" data-filter-group="location" data-filter="home" aria-pressed="false">At home</button>
+              <button class="filter-chip" type="button" data-filter-group="location" data-filter="gym" aria-pressed="false">At the gym</button>
+            </div>
+          </div>
+
+          <p class="results-count" data-results-count aria-live="polite">Showing 6 workouts</p>
+          <div class="workout-grid">
+            <a class="workout-card" data-audience="men" data-location="gym" href="https://www.youtube.com/results?search_query=men+gym+strength+training+workout" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-strength"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">24 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>STRENGTH</span><span>GYM</span></div><h3>Build your foundation</h3><p>A focused full-body strength session.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="workout-card" data-audience="women" data-location="home" href="https://www.youtube.com/results?search_query=women+at+home+low+impact+workout" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-mobility"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">18 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>LOW IMPACT</span><span>HOME</span></div><h3>Move with confidence</h3><p>Feel-good strength with no equipment.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="workout-card" data-audience="men" data-location="home" href="https://www.youtube.com/results?search_query=men+home+bodyweight+workout+no+equipment" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-bodyweight"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">16 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>BODYWEIGHT</span><span>HOME</span></div><h3>Power, anywhere</h3><p>Minimal space. Maximum energy.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="workout-card" data-audience="women" data-location="gym" href="https://www.youtube.com/results?search_query=women+gym+lower+body+strength+workout" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-lower"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">32 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>LOWER BODY</span><span>GYM</span></div><h3>Strong from the ground up</h3><p>Progressive legs and glutes training.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="workout-card" data-audience="men" data-location="gym" href="https://www.youtube.com/results?search_query=men+gym+conditioning+workout" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-conditioning"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">20 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>CONDITIONING</span><span>GYM</span></div><h3>Raise your capacity</h3><p>Intervals that build lasting endurance.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+            <a class="workout-card" data-audience="women" data-location="home" href="https://www.youtube.com/results?search_query=women+home+pilates+core+workout" target="_blank" rel="noreferrer">
+              <div class="workout-thumb thumb-core"><span class="play-mark" aria-hidden="true">▶</span><span class="duration">22 min</span></div>
+              <div class="workout-info"><div class="tag-row"><span>CORE & MOBILITY</span><span>HOME</span></div><h3>Find your center</h3><p>Core stability and mindful movement.</p><span class="workout-link">Watch workout <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </div>
+          <p class="filter-empty" data-filter-empty hidden>No workouts match both filters yet. Try another combination.</p>
+        </div>
+      </section>
 
       <!-- 
         - #CLASS

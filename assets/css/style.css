@@ -1663,7 +1663,6 @@ body {
 
 }
 
-
 /* statistics section */
 
 .stats-section {
@@ -1765,4 +1764,141 @@ body {
 
 .price-card li {
   margin: 15px 0;
+}
+
+/* FitterX premium refresh */
+:root {
+  --coquelicot: #c7f36b;
+  --coquelicot_20: rgba(199, 243, 107, .2);
+  --coquelicot_10: rgba(199, 243, 107, .1);
+  --rich-black-fogra-29-1: #11130f;
+  --rich-black-fogra-29-2: #090a08;
+  --silver-metallic: #c1c4bb;
+  --sonic-silver: #62665d;
+  --cadet-gray: #b5baad;
+  --section-padding: 100px;
+}
+
+body { color: #666a61; }
+.header { background: rgba(16, 18, 15, .94); box-shadow: 0 1px 0 rgba(255,255,255,.08); backdrop-filter: blur(16px); }
+.logo, .navbar-link { color: #f7f7f1; }
+.logo ion-icon { color: var(--coquelicot); }
+.header .btn-secondary { display: block; padding: 12px 22px; background: var(--coquelicot); color: #161910; font-weight: 700; border-radius: 3px; }
+.nav-open-btn { background: var(--coquelicot); border-radius: 3px; }
+.navbar { background: #11130f; }
+.navbar-link:is(:hover,:focus,.active) { color: var(--coquelicot); }
+.navbar-link::after { background: var(--coquelicot); }
+.btn { border-radius: 3px; letter-spacing: .08em; font-size: 1.3rem; }
+.btn-primary, .hero-subtitle .strong { background: var(--coquelicot); color: #15180f; }
+.btn-primary:is(:hover,:focus) { background: #e0ffac; color: #11130f; }
+.hero { min-height: 740px; padding-block-start: 180px; text-align: left; background-position: center; background-size: cover; }
+.hero::after { background: linear-gradient(90deg, #0b0d0b 10%, rgba(11,13,11,.88) 45%, rgba(11,13,11,.12) 100%); height: 100%; }
+.hero .container { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; }
+.hero-content { max-width: 620px; margin: 0; padding-bottom: 40px; }
+.hero-subtitle { margin: 0; padding: 0; background: none; color: var(--coquelicot); letter-spacing: .18em; font-size: 1.2rem; }
+.hero-subtitle .strong { padding: 0; margin-right: 10px; background: none; color: #fff; }
+.hero-title { font-size: clamp(5.5rem, 7vw, 9.5rem); line-height: .96; letter-spacing: -.055em; max-width: 700px; margin-block: 24px; }
+.hero .section-text { max-width: 490px; color: #c0c4b9; font-size: 1.7rem; margin-bottom: 32px; }
+.hero .btn { margin: 0; display: flex; align-items: center; gap: 18px; }
+.hero .btn span { font-size: 1.8rem; }
+.hero-banner { max-width: 550px; justify-self: end; }
+.hero-banner > img:first-child { filter: drop-shadow(0 30px 50px rgba(0,0,0,.5)); }
+.hero .circle { opacity: .46; }
+.hero .abs-img-1, .hero .abs-img-2 { width: 32%; }
+.section-subtitle { background: transparent; padding: 0; color: #6f8d3b; letter-spacing: .15em; font-size: 1.2rem; }
+.section-title { letter-spacing: -.035em; }
+.about { padding-top: 135px; }
+.about-banner::after { background: var(--coquelicot); border-radius: 3px; }
+.stats-section { background: #f1f2ed; padding-block: 38px; }
+.stats-section .container { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.stats-card { border-right: 1px solid #d8dbd1; text-align: center; }
+.stats-card:last-child { border: 0; }
+.stats-card h2 { font: 800 3.8rem var(--ff-catamaran); color: #171a14; }
+.stats-card p { font-size: 1.3rem; letter-spacing: .08em; text-transform: uppercase; }
+.workout-library { background: #f7f8f3; padding-block: 105px; }
+.library-heading { display: flex; align-items: end; justify-content: space-between; gap: 32px; margin-bottom: 38px; }
+.library-heading .section-title { margin: 10px 0; font-size: clamp(3.6rem,5vw,5.6rem); }
+.library-heading .section-text { font-size: 1.6rem; }
+.text-link { display: inline-flex; gap: 14px; align-items: center; color: #31362a; font-size: 1.35rem; font-weight: 600; padding-bottom: 8px; border-bottom: 1px solid #a9b092; white-space: nowrap; }
+.workout-filters { display: flex; justify-content: space-between; gap: 28px; padding: 22px 0; border-block: 1px solid #dfe1d9; }
+.filter-group { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.filter-label { color: #7b8075; font-size: 1.25rem; margin-right: 10px; }
+.filter-chip { padding: 9px 15px; color: #555a50; border: 1px solid transparent; border-radius: 30px; font-size: 1.3rem; transition: .2s ease; }
+.filter-chip:hover { border-color: #c3c9b8; }
+.filter-chip.is-selected { background: #191d15; color: white; }
+.results-count { padding-block: 20px 14px; color: #898d84; font-size: 1.25rem; }
+.workout-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+.workout-card { background: #fff; border: 1px solid #e8e9e3; color: inherit; transition: transform .25s ease, box-shadow .25s ease; }
+.workout-card:hover { transform: translateY(-5px); box-shadow: 0 18px 35px rgba(28,34,19,.1); }
+.workout-card[hidden] { display: none; }
+.workout-thumb { position: relative; aspect-ratio: 1.72; display: grid; place-items: center; overflow: hidden; background-position: center; background-size: cover; }
+.workout-thumb::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg,rgba(8,10,8,.5),transparent 55%); }
+.thumb-strength { background-image: url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1000&q=85'); }
+.thumb-mobility { background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=85'); }
+.thumb-bodyweight { background-image: url('https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=1000&q=85'); }
+.thumb-lower { background-image: url('https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85'); }
+.thumb-conditioning { background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=85'); }
+.thumb-core { background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1000&q=85'); }
+.play-mark { z-index: 1; display: grid; place-items: center; width: 52px; height: 52px; padding-left: 3px; border-radius: 50%; color: #171a13; background: var(--coquelicot); font-size: 1.5rem; }
+.duration { position: absolute; z-index: 1; right: 14px; bottom: 13px; padding: 4px 8px; border-radius: 2px; background: rgba(10,12,10,.78); color: #fff; font-size: 1.1rem; }
+.workout-info { padding: 20px 20px 22px; }
+.tag-row { display: flex; justify-content: space-between; color: #7c8d5c; font-size: 1rem; font-weight: 700; letter-spacing: .12em; }
+.workout-info h3 { margin-top: 11px; color: #1d2119; font: 700 2.2rem var(--ff-catamaran); }
+.workout-info p { margin-top: 5px; font-size: 1.35rem; }
+.workout-link { display: flex; justify-content: space-between; margin-top: 18px; padding-top: 13px; border-top: 1px solid #eceee7; color: #252a20; font-size: 1.2rem; font-weight: 600; }
+.workout-link span { color: #6e883d; font-size: 1.6rem; }
+.filter-empty { padding: 32px 0; color: #777d70; }
+.testimonial, .pricing, .blog { padding-block: 100px; }
+.testimonial-card, .price-card { border-radius: 3px; }
+.price-card.active { border-color: var(--coquelicot); }
+.class { padding-top: 100px; }
+.footer { background-color: #10120f; }
+.footer .logo { color: #fff; }
+.footer-bottom { background: #090a08; }
+.theme-toggle { width: 40px; height: 40px; margin-left: 12px; border: 1px solid rgba(255,255,255,.22); background: transparent; color: #f7f7f1; border-radius: 50%; font-size: 2rem; line-height: 1; }
+.theme-toggle:hover { color: var(--coquelicot); border-color: var(--coquelicot); }
+:root[data-theme="light"] body { background: #f7f8f3; color: #555a50; }
+:root[data-theme="light"] .header { background: rgba(250,251,247,.94); box-shadow: 0 1px 0 rgba(20,25,15,.12); }
+:root[data-theme="light"] .logo, :root[data-theme="light"] .navbar-link { color: #171a14; }
+:root[data-theme="light"] .navbar { background: #f7f8f3; }
+:root[data-theme="light"] .hero { color: #4d5149; }
+:root[data-theme="light"] .hero::after { background: linear-gradient(90deg,rgba(247,248,243,.97),rgba(247,248,243,.86) 48%,rgba(247,248,243,.2)); }
+:root[data-theme="light"] .hero-title, :root[data-theme="light"] .hero-subtitle .strong { color: #151811; }
+:root[data-theme="light"] .hero .section-text { color: #555a50; }
+:root[data-theme="light"] .hero-subtitle { color: #668b2a; }
+:root[data-theme="light"] .bg-dark { background-color: #e9ece3; color: #555a50; }
+:root[data-theme="light"] .bg-dark .section-title, :root[data-theme="light"] .bg-dark .h2 { color: #171a14; }
+:root[data-theme="light"] .class { background-blend-mode: screen; }
+:root[data-theme="light"] .workout-library { background: #f0f2eb; }
+:root[data-theme="light"] .workout-card { background: #fff; }
+:root[data-theme="light"] .testimonial-card, :root[data-theme="light"] .price-card { background: #fff; color: #555a50; }
+:root[data-theme="light"] .footer { background: #e9ece3; color: #555a50; }
+:root[data-theme="light"] .footer .logo, :root[data-theme="light"] .footer .h3 { color: #171a14; }
+:root[data-theme="light"] .footer-bottom { background: #dce0d5; }
+:root[data-theme="light"] .theme-toggle { border-color: rgba(20,25,15,.22); color: #171a14; }
+
+@media (max-width: 767px) {
+  .header .btn-secondary { display: none; }
+  .hero { min-height: 0; padding-block: 145px 55px; }
+  .hero .container { grid-template-columns: 1fr; gap: 0; }
+  .hero-content { padding-bottom: 20px; }
+  .hero-title { font-size: clamp(5rem, 15vw, 7.2rem); }
+  .hero-banner { width: min(100%, 430px); justify-self: center; }
+  .about { padding-top: 85px; }
+  .stats-section .container { grid-template-columns: repeat(2,1fr); row-gap: 24px; }
+  .stats-card:nth-child(2) { border: 0; }
+  .library-heading { align-items: start; flex-direction: column; gap: 12px; }
+  .workout-filters { flex-direction: column; gap: 14px; }
+  .filter-group { gap: 4px; }
+  .filter-label { flex-basis: 100%; margin-bottom: 4px; }
+  .filter-chip { padding: 8px 12px; }
+  .workout-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
+  .workout-info { padding: 14px; }
+  .workout-info h3 { font-size: 1.8rem; }
+  .workout-info p { font-size: 1.2rem; }
+}
+@media (max-width: 480px) {
+  .workout-grid { grid-template-columns: 1fr; }
+  .workout-thumb { aspect-ratio: 1.9; }
+  .hero .section-text { font-size: 1.5rem; }
 }

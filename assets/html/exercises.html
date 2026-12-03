@@ -1,162 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Exercise Library | FitterX</title>
-
-    <link rel="stylesheet" href="../css/excercises.css">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Catamaran:wght@600;700;800;900&family=Rubik:wght@400;500;700&display=swap"
-        rel="stylesheet">
-    <link rel="shortcut icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11130f">
+  <meta name="description" content="Explore FitterX workout videos by muscle group, training location, and audience.">
+  <title>Workout Library | FitterX</title>
+  <link rel="stylesheet" href="../css/excercises.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@600;700;800;900&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="../../favicon.svg" type="image/svg+xml">
 </head>
-
 <body>
-
-    <header>
-
-        <div class="container">
-
-            <a href="../../index.html" class="logo">
-                <span>FitterX</span>
-            </a>
-
-            <a href="../../index.html" class="home-btn">
-                ← Back Home
-            </a>
-
+  <header class="library-header"><div class="container">
+    <a href="../../index.html" class="logo"><span class="brand-mark">F</span> FitterX</a>
+    <nav aria-label="Breadcrumb"><a href="../../index.html">Home</a><span>/</span><span>Workout library</span></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch theme"><span aria-hidden="true">☼</span></button>
+  </div></header>
+  <main>
+    <section class="library-hero"><div class="container">
+      <p class="eyebrow">MOVE WITH PURPOSE · TRAIN YOUR WAY</p>
+      <h1>Your next session<br><em>starts here.</em></h1>
+      <p class="intro">Find a session for every muscle, every space, and every kind of training day. Choose your filters and press play.</p>
+      <div class="library-meta"><span><strong>10</strong> muscle groups</span><span><strong>40</strong> curated searches</span><span>Always free to explore</span></div>
+    </div></section>
+    <section class="library-content" aria-label="Workout videos"><div class="container">
+      <div class="library-toolbar">
+        <div class="filter-block"><span class="filter-heading">Muscle group</span><div class="filter-pills" role="group" aria-label="Filter by muscle group" data-filter-group="muscle">
+          <button class="filter-pill is-active" data-value="all" aria-pressed="true">All groups</button>
+          <button class="filter-pill" data-value="chest" aria-pressed="false">Chest</button><button class="filter-pill" data-value="back" aria-pressed="false">Back</button><button class="filter-pill" data-value="shoulders" aria-pressed="false">Shoulders</button><button class="filter-pill" data-value="arms" aria-pressed="false">Arms</button><button class="filter-pill" data-value="legs" aria-pressed="false">Legs</button><button class="filter-pill" data-value="glutes" aria-pressed="false">Glutes</button><button class="filter-pill" data-value="core" aria-pressed="false">Core</button><button class="filter-pill" data-value="cardio" aria-pressed="false">Cardio</button>
+        </div></div>
+        <div class="filter-row">
+          <label class="select-label">Training for<select id="audience-filter"><option value="all">Everyone</option><option value="men">Men</option><option value="women">Women</option></select></label>
+          <label class="select-label">Training at<select id="location-filter"><option value="all">Home or gym</option><option value="home">At home</option><option value="gym">At the gym</option></select></label>
+          <button class="reset-filter" id="reset-filters" type="button">Reset filters ↺</button>
         </div>
-
-    </header>
-
-
-
-    <section class="hero">
-
-        <div class="container">
-
-            <p class="subtitle">
-                Exercise Library
-            </p>
-
-            <h1>
-                Train Every Muscle Group
-            </h1>
-
-            <p class="hero-text">
-                Choose a muscle group and discover the best exercises with videos, sets, reps and proper form.
-            </p>
-
-        </div>
-
-    </section>
-
-
-
-
-    <section class="exercise">
-
-        <div class="container">
-
-            <div class="exercise-grid">
-
-
-                <div class="exercise-card">
-                    <img src="../images/chest.png" alt="Chest">
-                    <h2>💪 Chest</h2>
-                    <p>Build a bigger and stronger chest.</p>
-                    <a href="chest.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/back.png" alt="Back">
-                    <h2>🏋 Back</h2>
-                    <p>Develop width and thickness.</p>
-                    <a href="back.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/shoulder.png" alt="Shoulders">
-                    <h2>🔥 Shoulders</h2>
-                    <p>Create broader shoulders.</p>
-                    <a href="shoulders.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/biceps.png" alt="Biceps">
-                    <h2>💥 Biceps</h2>
-                    <p>Build impressive arms.</p>
-                    <a href="biceps.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/triceps.png" alt="Triceps">
-                    <h2>⚡ Triceps</h2>
-                    <p>Increase arm strength and size.</p>
-                    <a href="triceps.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/forearms.png" alt="Forearms">
-                    <h2>✊ Forearms</h2>
-                    <p>Improve grip and forearm strength.</p>
-                    <a href="forearms.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/legs.png" alt="Legs">
-                    <h2>🦵 Legs</h2>
-                    <p>Train quads, hamstrings and calves.</p>
-                    <a href="legs.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/abs.png" alt="Abs">
-                    <h2>🔥 Abs</h2>
-                    <p>Build a stronger core.</p>
-                    <a href="abs.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/glutes.png" alt="Glutes">
-                    <h2>🍑 Glutes</h2>
-                    <p>Develop powerful glutes.</p>
-                    <a href="glutes.html">Explore</a>
-                </div>
-
-                <div class="exercise-card">
-                    <img src="../images/cardio.png" alt="Cardio">
-                    <h2>❤️ Cardio</h2>
-                    <p>Boost stamina and endurance.</p>
-                    <a href="cardio.html">Explore</a>
-                </div>
-
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <footer>
-
-        <div class="container">
-
-            <p>
-                © 2026 FitterX. All Rights Reserved.
-            </p>
-
-        </div>
-
-    </footer>
-
+      </div>
+      <div class="results-line"><p data-results aria-live="polite">Showing all 40 workout options</p><span>Opens on YouTube ↗</span></div>
+      <div class="video-grid" id="video-grid"></div>
+      <p class="no-results" id="no-results" hidden>No sessions found for that combination. Try another filter.</p>
+      <p class="library-note">Video links open YouTube in a new tab. Choose the coach and exact session that fit your level.</p>
+    </div></section>
+  </main>
+  <footer><div class="container"><a href="../../index.html" class="logo">FitterX</a><span>Train consistently. Feel the difference.</span><a href="../../index.html">Back to home ↑</a></div></footer>
+  <script src="../js/exercises.js" defer></script>
 </body>
-
 </html>

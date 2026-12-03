@@ -52,3 +52,61 @@ window.addEventListener("scroll", function () {
     backTopBtn.classList.remove("active");
   }
 });
+
+/**
+ * Workout library filters
+ */
+const workoutFilters = document.querySelectorAll("[data-filter-group]");
+const workoutCards = document.querySelectorAll(".workout-card");
+const resultsCount = document.querySelector("[data-results-count]");
+const emptyState = document.querySelector("[data-filter-empty]");
+const selectedFilters = { audience: "all", location: "all" };
+
+const themeToggle = document.querySelector("[data-theme-toggle]");
+const savedTheme = localStorage.getItem("fitterx-theme");
+if (savedTheme === "light") document.documentElement.dataset.theme = "light";
+if (themeToggle) {
+  const syncThemeToggle = function () {
+    const light = document.documentElement.dataset.theme === "light";
+    themeToggle.setAttribute("aria-label", light ? "Switch to dark mode" : "Switch to light mode");
+    themeToggle.innerHTML = `<span aria-hidden="true">${light ? "☾" : "☼"}</span>`;
+  };
+  syncThemeToggle();
+  themeToggle.addEventListener("click", function () {
+    const light = document.documentElement.dataset.theme !== "light";
+    document.documentElement.dataset.theme = light ? "light" : "dark";
+    localStorage.setItem("fitterx-theme", light ? "light" : "dark");
+    syncThemeToggle();
+  });
+}
+
+const updateWorkoutLibrary = function () {
+  let visibleCount = 0;
+
+  workoutCards.forEach(function (card) {
+    const matchesAudience = selectedFilters.audience === "all" || card.dataset.audience === selectedFilters.audience;
+    const matchesLocation = selectedFilters.location === "all" || card.dataset.location === selectedFilters.location;
+    const isVisible = matchesAudience && matchesLocation;
+
+    card.hidden = !isVisible;
+    if (isVisible) visibleCount += 1;
+  });
+
+  if (resultsCount) resultsCount.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "workout" : "workouts"}`;
+  if (emptyState) emptyState.hidden = visibleCount > 0;
+};
+
+workoutFilters.forEach(function (button) {
+  button.addEventListener("click", function () {
+    const group = button.dataset.filterGroup;
+    selectedFilters[group] = button.dataset.filter;
+
+    document.querySelectorAll(`[data-filter-group="${group}"]`).forEach(function (option) {
+      const isSelected = option === button;
+      option.classList.toggle("is-selected", isSelected);
+      option.setAttribute("aria-pressed", String(isSelected));
+    });
+
+    updateWorkoutLibrary();
+  });
+});
